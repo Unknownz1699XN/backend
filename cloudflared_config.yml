@@ -1,0 +1,7 @@
+tunnel: <your-tunnel-id>
+credentials-file: /root/.cloudflared/<your-tunnel-id>.json
+
+ingress:
+  - hostname: xiiixii.com
+    service: http://localhost:1312
+  - service: http_status:404

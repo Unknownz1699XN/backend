@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+aiofiles
+requests
+# Add other specific tool dependencies here
+# image_tools
+pillow
+# pdf_tools
+# ocr_tools
+# ai_layout
